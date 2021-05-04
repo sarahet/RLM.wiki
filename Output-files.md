@@ -1,5 +1,3 @@
-# Output files
-
 RLM offers multiple different output files that can be requested all together or separately. Which output files will be computed can be set via the ```-s``` option. This option can be set to either ```single_read```, ```entropy```, ```pdr``` or ```all```.
 
 ## Single read output
