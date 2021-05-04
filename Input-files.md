@@ -1,5 +1,3 @@
-# Input files
-
 ## Reads
 The main input for RLM consists of a BAM file from a bisulfite sequencing alignment tool. RLM supports BAM files from either BSMAP, BISMARK or segemehl and the used alignment tool needs to be specified when running RLM using the option ```-a```. All three alignment tools use different tags to report the strand each read originated from and based on this option RLM will choose which tag to look for.
 
