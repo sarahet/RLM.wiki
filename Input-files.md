@@ -3,7 +3,7 @@ The main input for RLM consists of a BAM file from a bisulfite sequencing alignm
 
 We recommend trimming of low quality bases (and potentially tail trimming for swift libraries) prior to the alignment (e.g. using cutadapt) as well as the removal of technical duplicates after the alignment (e.g. using Picard MarkDuplicates). This way technical bias is reduced and read-level metrics are not influenced by artefacts. We also recommend sorting the BAM file in order to reduce memory consumption while running RLM in paired-end mode but RLM can also process unsorted BAM files.
 
-RLM can process BAM files of different bisulfite sequencing experiments such as whole genome bisulfite sequencing (WGBS), reduced representation bisulfite sequencing (RRBS), hybrid capture methods or amplicons with single-end or paired-end reads. For RRBS, RLM ignores the first artifical CpG (or last CpG for second in pair, see the Babraham [RRBS guide](https://www.bioinformatics.babraham.ac.uk/projects/bismark/RRBS_Guide.pdf)). For RRBS, we recommend using BSMAP in RRBS mode in order to reduce runtime and avoid mis-mappings.
+RLM can process BAM files of different bisulfite sequencing experiments such as whole genome bisulfite sequencing (WGBS), reduced representation bisulfite sequencing (RRBS), hybrid capture methods or amplicons with single-end or paired-end reads. For RRBS, we recommend using BSMAP in RRBS mode in order to reduce runtime and avoid mis-mappings.
 
 ## Reference genome
 
