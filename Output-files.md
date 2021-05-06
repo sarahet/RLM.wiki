@@ -44,8 +44,8 @@ For every 4-mer of consecutive CpGs that are spanned by a user-defined minimum n
 1) The chromosome.
 2) The start position of the first CpG in the 4-mer (0-based, half-open intervals).
 3) The end position of the first CpG in the 4-mer (0-based, half-open intervals).
-4) The methylation entropy calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Xie et al.](https://academic.oup.com/nar/article/39/10/4099/1303103).
-5) The methylation epipolymorphism calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Landan et al.](https://www.nature.com/articles/ng.2442?proof=t).
+4) The methylation entropy calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Xie et al.](https://academic.oup.com/nar/article/39/10/4099/1303103)
+5) The methylation epipolymorphism calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Landan et al.](https://www.nature.com/articles/ng.2442?proof=t)
 6) The count of reads for all possible 16 epialleles that underlay the entropy and epipolymorphism calculations (16 columns, the header defines the epiallele per column. Capital ```G``` indicates methylation, lower case ```G``` refers to unmethylated CpGs).
 7) The mean methylation of the 4-mer based on all 4 CpGs across all considered reads. This might slightly deviate from the value that can be calculated from normal methylation calling since RLM excludes certain reads that might be considered by standard methylation callers such as secondary alignments, split reads, pairs where only one mate is mapped, etc.).
 8) The coverage defined as the number of reads considered that span the complete 4-mer.
@@ -69,7 +69,7 @@ For every CpG that is spanned by a user-defined minimum number of reads (default
 1) The chromosome.
 2) The start position of the CpG (0-based, half-open intervals).
 3) The end position of the CpG (0-based, half-open intervals).
-4) The percent of discordant reads (PDR) calculated based on the reads that span the CpG. The number of discordant reads (neither completely unmethylated nor completely methylated reads) is normalized by the total number of considered reads. For more information on this score see [Landau et al.](https://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00416-4).
+4) The percent of discordant reads (PDR) calculated based on the reads that span the CpG. The number of discordant reads (neither completely unmethylated nor completely methylated reads) is normalized by the total number of considered reads. For more information on this score see [Landau et al.](https://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00416-4)
 5) The average read transition score (RTS) calculated based on the reads that span the CpG. The RTS per read (see single read output) normalized by the total number of reads spanning the CpG.
 6) The mean methylation of CpG across all considered reads. This might slightly deviate from the value that can be calculated from normal methylation calling since RLM excludes certain reads that might be considered by standard methylation callers such as secondary alignments, split reads, pairs where only one mate is mapped, etc.).
 7) The coverage defined as the number of reads considered that span the CpG.
