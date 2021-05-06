@@ -25,7 +25,7 @@ For every read, 10 different fields are reported:
 9) The transition score of the read (how often does the pattern switch from methylated to unmethylated for consecutive CpGs normalized by the possible number of transitions n - 1)
 10) The mean methylation of the read based on all CpGs spanned by it.
 
-Note: If trimming of reads in the RRBS mode is enabled, the start and end position of the reads will match the sequence considered for RLM and will be truncated either at the 3' end (single-end/directional libraries) or both ends (paired-end/non-directional libraries).
+Note: If trimming of reads in the RRBS mode is enabled, the start and end position of the reads will match the sequence considered for RLM and will be truncated either at the 3' end (reads originating from the original forward/reverse strand) or 5' end (reads originating from the reverse complement of the original forward/reverse strand).
 
 ## Entropy output
 
