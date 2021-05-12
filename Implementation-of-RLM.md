@@ -4,6 +4,7 @@ RLM processes BAM files by streaming over the input records. Generally, reads ge
 * Not mapped in pair for paired-end reads
 * Are QC-failed
 * Are PCR or optical duplicates
+* Contain indwells
 * Fail a user-defined mapping quality threshold (default: 30)
 * Contain mismatches at CpG positions or less than 3 CpGs (A minimum number of CpGs is required to make a useful statement about heterogeneity or methylation patterns. For entropy and epipolymorphism calculations at least 4 CpGs need to be present.)
 
