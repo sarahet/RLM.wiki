@@ -5,7 +5,7 @@ RLM is a standalone application that processes a BAM file and returns output fil
 Entropy, epipolymorphism, PDR and RTS can be visualized per 4-mer or CpG e.g. using UCSCtools:
 
 ```
-cut -f 1,2,3,4 output_entropy.bed > entropy.bedgraph
+cut -f 1,2,3,4 output_entropy.bed | sed '1d' | sort -k1,1 -k2,2n > entropy.bedgraph
 bedGraphToBigWig entropy.bedgraph genome.chrom.sizes entropy.bw
 ```
 
