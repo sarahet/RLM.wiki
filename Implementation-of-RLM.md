@@ -10,6 +10,8 @@ RLM processes BAM files by streaming over the input records. Generally, reads ge
 
 For every read, the methylation status of each CpG is detected and read-wise methylation statistics are reported. Additionally, if PDR/RTS scores or entropy/epipolymorphism scores are requested, these are calculated for all CpGs or 4-mers covered by a minimum number of reads defined by the user (default: 10).
 
+**Indels**: Indels complicate read-level analyses because CpGs can potentially be inserted or (partially) deleted which makes it tricky to compute valid statistics for such regions. Therefore, currently reads containing indels are not included in the analysis. However, pairs where one mate contains an indel while the other does not will be partially processed using only the mate without indels.
+
 ## Paired-end sequencing mode
 
 For paired-end reads, reads get stored in memory until the mate is mapped. Depending on the fragment size, mates are mapped with a specific insertion size but sometimes also overlap each other. This brings confounding factors into the read-level statistics calculation: The two mates belong to the same allele and if both reads would be treated independently, the overlapping positions would be counted twice for the same allele and by that biasing the population heterogeneity measurement. RLM therefore merges overlapping reads of the same pair into one long, contiguous read which is then further processed. This procedure has the additional advantage that more consecutive CpGs on the same read can be examined and increase the genome-wide coverage when looking at scores such as entropy.
