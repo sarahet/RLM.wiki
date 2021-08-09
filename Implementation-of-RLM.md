@@ -1,7 +1,6 @@
 RLM processes BAM files by streaming over the input records. Generally, reads get excluded if they:
 
 * Are not a primary alignment
-* Not mapped in pair for paired-end reads
 * Are QC-failed
 * Are PCR or optical duplicates
 * Contain indels
