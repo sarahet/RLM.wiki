@@ -7,4 +7,4 @@ RLM offers fast and scalable processing of bisulfite converted sequence alignmen
 * [Implementation of RLM](https://github.com/sarahet/RLM/wiki/Implementation-of-RLM)
 * [Input requirements and suggestions](https://github.com/sarahet/RLM/wiki/Input-files)
 * [Output formats](https://github.com/sarahet/RLM/wiki/Output-files)
-* [Post-processing](https://github.com/sarahet/RLM/wiki/Post-processing-and-use-cases)
+* [Post-processing and use cases](https://github.com/sarahet/RLM/wiki/Post-processing-and-use-cases)
