@@ -11,7 +11,7 @@ bedGraphToBigWig entropy.bedgraph genome.chrom.sizes entropy.bw
 
 Note: Entropy and epipolymorphism will be reported using the coordinates of the first CpG in a 4-mer.
 
-
+[[/images/example_dname_entropy.png]]
 
 ## Aggregation per feature
 
