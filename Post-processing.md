@@ -1,4 +1,4 @@
-RLM is a standalone application that processes a BAM file and returns output files containing methylation information and read-level metrics for and based on single reads. These output files can be used for downstream processing using common command line tools such as bedtools or UCSCtools and visualized in R. In the following, we describe the processing of an example file using RLM and simple potential steps to visualize the read-level information.
+RLM is a standalone application that processes a BAM file and returns output files containing methylation information and read-level metrics for and based on single reads. These output files can be used for downstream processing using common command line tools such as bedtools or UCSCtools and visualized in R. In the following, we describe the processing of an example file using RLM and simple potential steps to visualize the read-level information. We also provide an Rmarkdown script within this repository that creates global and - if desired - feature-wise summary statistics based on the RLM output.
 
 ## Browser tracks
 
@@ -10,6 +10,8 @@ bedGraphToBigWig entropy.bedgraph genome.chrom.sizes entropy.bw
 ```
 
 Note: Entropy and epipolymorphism will be reported using the coordinates of the first CpG in a 4-mer.
+
+
 
 ## Aggregation per feature
 
