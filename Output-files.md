@@ -47,7 +47,7 @@ For every 4-mer of consecutive CpGs that are spanned by a user-defined minimum n
 4) The methylation entropy calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Xie et al.](https://academic.oup.com/nar/article/39/10/4099/1303103)
 5) The methylation epipolymorphism calculated for the 4-mer based on the reads that span the complete 4-mer. For more information on this score see [Landan et al.](https://www.nature.com/articles/ng.2442?proof=t)
 6) The count of reads for all possible 16 epialleles that underlay the entropy and epipolymorphism calculations (16 columns, the header defines the epiallele per column. Capital ```G``` indicates methylation, lower case ```G``` refers to unmethylated CpGs).
-7) The mean methylation of the 4-mer based on all 4 CpGs across all considered reads. This might slightly deviate from the value that can be calculated from normal methylation calling since RLM excludes certain reads that might be considered by standard methylation callers such as secondary alignments, split reads, pairs where only one mate is mapped, etc.).
+7) The mean methylation of the 4-mer based on all 4 CpGs across all considered reads. This might slightly deviate from the value that can be calculated by standard methylation calling since RLM excludes certain reads that might be considered by standard methylation callers such as reads with indels, low quality reads, etc.
 8) The coverage defined as the number of reads considered that span the complete 4-mer.
 
 4-mers are reported using the first CpG as position in order to allow creating browser tracks but the value refers to the complete 4-mer starting with this CpG.
