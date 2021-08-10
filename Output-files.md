@@ -70,7 +70,7 @@ For every CpG that is spanned by a user-defined minimum number of reads (default
 2) The start position of the CpG (0-based, half-open intervals).
 3) The end position of the CpG (0-based, half-open intervals).
 4) The percent of discordant reads (PDR) calculated based on the reads that span the CpG. The number of discordant reads (neither completely unmethylated nor completely methylated reads) is normalized by the total number of considered reads. For more information on this score see [Landau et al.](https://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00416-4)
-5) The average read transition score (RTS) calculated based on the reads that span the CpG. The RTS per read (see single read output) normalized by the total number of reads spanning the CpG. For more information on this score see [Charlton et al.](https://www.nature.com/articles/s41594-018-0046-4?WT.feed_name=subjects_dna-replication)
+5) The average read transition score (RTS) calculated based on the reads that span the CpG. The transition score per read (see single read output) normalized by the total number of reads spanning the CpG. For more information on this score see [Charlton et al.](https://www.nature.com/articles/s41594-018-0046-4?WT.feed_name=subjects_dna-replication)
 6) The mean methylation of CpG across all considered reads. This might slightly deviate from the value that can be calculated from normal methylation calling since RLM excludes certain reads that might be considered by standard methylation callers such as secondary alignments, split reads, pairs where only one mate is mapped, etc.).
 7) The coverage defined as the number of reads considered that span the CpG.
 
